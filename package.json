@@ -21,9 +21,9 @@
     "bench:hook": "pnpm --filter taperd build && node scripts/bench-hook.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.14",
-    "@types/node": "^22.18.0",
-    "typescript": "7.0.2",
-    "vitest": "5.0.1"
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "^26.6.12",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   }
 }
